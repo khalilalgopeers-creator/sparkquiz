@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg: #F0F4F8;
+  --accent: #4F46E5;
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --panel: #FFFFFF;
+  --text: #1E293B;
+}
+
+@theme {
+  --font-sans: "Inter", -apple-system, sans-serif;
+  --font-display: "Inter", -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.dense-card {
+  background: var(--panel);
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+  border: 1px solid rgba(0,0,0,0.05);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.timer-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 4px solid var(--warning);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--warning);
+}
+
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 16px 20px;
+  border: 2px solid #E2E8F0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  background: white;
+  transition: all 0.1s ease;
+  color: var(--text);
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: #EEF2FF;
+}
+
+.option-btn.selected {
+  border-color: var(--accent);
+  background: #EEF2FF;
+  color: var(--accent);
+}
+
+.option-btn.correct {
+  border-color: var(--success);
+  background: #F0FDF4;
+  color: #166534;
+}
+
+.option-btn.incorrect {
+  border-color: var(--danger);
+  background: #FEF2F2;
+  color: #991B1B;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.progress-fill {
+  background: var(--accent);
+  height: 100%;
+}
+
+.ai-glow {
+  position: relative;
+  border: 1px solid #C4B5FD;
+  background: linear-gradient(135deg, #FAF5FF 0%, #FFFFFF 100%);
+}
+.ai-glow::after {
+  content: 'AI POWERED';
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background: #8B5CF6;
+  color: white;
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
