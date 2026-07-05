@@ -2,19 +2,20 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/khalilalgopeers-creator/sparkquiz/blob/d8181f352630b403f2ee11db172463145747b1ef/sparkquiz.PNG" />
 </div>
 
-# Run and deploy your AI Studio app
+# about
 
-This contains everything you need to run your app locally.
+it is an app which generates quizzes to solve.
 
-View your app in AI Studio: https://ai.studio/apps/4ee659aa-a962-4b9b-a829-a155f3e55853
+you can view it : https://ai.studio/apps/4ee659aa-a962-4b9b-a829-a155f3e55853
 
-## Run Locally
+## features
 
-**Prerequisites:**  Node.js
+we hae difficulties 
+ `easy`
+ `medium`
+ `hard`
 
+choose either `festival`, `stem` or make your own 
+then it will show set of questions  then shows the result
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+then the results
