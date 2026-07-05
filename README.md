@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/khalilalgopeers-creator/sparkquiz/blob/d8181f352630b403f2ee11db172463145747b1ef/sparkquiz.PNG" />
 </div>
 
 # Run and deploy your AI Studio app
